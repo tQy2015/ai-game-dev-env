@@ -20,6 +20,7 @@
 2. VSCode → Git / GitHub → Claude Code（またはCodex）→ Unity → Maya の順に導入
 3. うまく動かないときは [docs/cli-path.md](docs/cli-path.md)（ターミナルでツールが見つからない場合）・[docs/faq.md](docs/faq.md)（よくある質問）
 4. 応用: [docs/06-natural-language-placement.md](docs/06-natural-language-placement.md)（自然言語でシーンにアセットを配置する・任意）
+5. 付録: [docs/appendix-maya-linux.md](docs/appendix-maya-linux.md)（Linux で Maya を使う場合の注意・教員向け・任意）
 
 ## 注意（必ず読む）
 
